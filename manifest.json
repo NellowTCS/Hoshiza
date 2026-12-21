@@ -1,12 +1,12 @@
 {
   "app": "Hoshiza",
   "mode": "commit",
-  "latest": "ad5da73fd3bd156d22126bf322f18aaf26e3ad9e",
+  "latest": "92ca78d7c207e32d56b6b6d9ae44ba2673819d82",
   "files": [
     "404.html",
     "_app/immutable/assets/0.CH4i1Clo.css",
     "_app/immutable/assets/2.ZOPRotZh.css",
-    "_app/immutable/chunks/9Ua1U23d.js",
+    "_app/immutable/chunks/B8IeXXvY.js",
     "_app/immutable/chunks/Beqi9dRN.js",
     "_app/immutable/chunks/BlFhjFwu.js",
     "_app/immutable/chunks/Bz59WLjE.js",
@@ -14,12 +14,12 @@
     "_app/immutable/chunks/DQFqzJ2T.js",
     "_app/immutable/chunks/DouJ_V_x.js",
     "_app/immutable/chunks/R788qrqa.js",
-    "_app/immutable/entry/app.taZ2dd_l.js",
+    "_app/immutable/entry/app.DtxAsWyY.js",
     "_app/immutable/entry/payload.DSmR2FwN.js",
     "_app/immutable/entry/start.BD4Pkqpm.js",
-    "_app/immutable/nodes/0.B3E9rITd.js",
+    "_app/immutable/nodes/0.Lia4SEAg.js",
     "_app/immutable/nodes/1.DXGgdFe4.js",
-    "_app/immutable/nodes/2.DpH5D-pW.js",
+    "_app/immutable/nodes/2.D1kDzz9n.js",
     "_app/version.json",
     "apple-touch-icon-180x180.png",
     "favicon.ico",
@@ -38,5 +38,5 @@
     "sw.js",
     "workbox-201da5cb.js"
   ],
-  "timestamp": 1797777371
+  "timestamp": 1797878116
 }
