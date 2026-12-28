@@ -1,25 +1,25 @@
 {
   "app": "Hoshiza",
   "mode": "commit",
-  "latest": "0f94ccfda35a5752c1ec461c06411746fca93010",
+  "latest": "79d23216592c232cf07f10358b6f20c015c57264",
   "files": [
     "404.html",
     "_app/immutable/assets/0.CH4i1Clo.css",
     "_app/immutable/assets/2.ZOPRotZh.css",
-    "_app/immutable/chunks/BCC25iXN.js",
-    "_app/immutable/chunks/BS3XBT2s.js",
     "_app/immutable/chunks/Beqi9dRN.js",
-    "_app/immutable/chunks/BlFhjFwu.js",
-    "_app/immutable/chunks/CyZ8h-xB.js",
-    "_app/immutable/chunks/MBcgO7Hd.js",
-    "_app/immutable/chunks/R788qrqa.js",
-    "_app/immutable/chunks/ajEkKx98.js",
-    "_app/immutable/entry/app.CxryfOVE.js",
+    "_app/immutable/chunks/Btf6040_.js",
+    "_app/immutable/chunks/CMWs5IxF.js",
+    "_app/immutable/chunks/CboR53MM.js",
+    "_app/immutable/chunks/D6q923md.js",
+    "_app/immutable/chunks/DQtX7Nic.js",
+    "_app/immutable/chunks/QkVDlOw7.js",
+    "_app/immutable/chunks/Tajvzt7p.js",
+    "_app/immutable/entry/app.qeAb5kTb.js",
     "_app/immutable/entry/payload.DSmR2FwN.js",
-    "_app/immutable/entry/start.CN0AMXOd.js",
-    "_app/immutable/nodes/0.1Yr1PQts.js",
-    "_app/immutable/nodes/1.G_GvXkyG.js",
-    "_app/immutable/nodes/2.ItErTOi4.js",
+    "_app/immutable/entry/start.xZs7gxNw.js",
+    "_app/immutable/nodes/0.4M2Qm-jG.js",
+    "_app/immutable/nodes/1._l1QjS2J.js",
+    "_app/immutable/nodes/2.LTYL-6qq.js",
     "_app/version.json",
     "apple-touch-icon-180x180.png",
     "favicon.ico",
@@ -36,7 +36,7 @@
     "screenshots/map-view-mobile.png",
     "screenshots/map-view.png",
     "sw.js",
-    "workbox-201da5cb.js"
+    "workbox-e50f449c.js"
   ],
-  "timestamp": 1798288160
+  "timestamp": 1798466346
 }
