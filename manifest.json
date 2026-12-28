@@ -1,7 +1,7 @@
 {
   "app": "Hoshiza",
   "mode": "commit",
-  "latest": "79d23216592c232cf07f10358b6f20c015c57264",
+  "latest": "7839ad0f335b7d15a2a5b2809f9c90e477270c4b",
   "files": [
     "404.html",
     "_app/immutable/assets/0.CH4i1Clo.css",
@@ -12,14 +12,14 @@
     "_app/immutable/chunks/CboR53MM.js",
     "_app/immutable/chunks/D6q923md.js",
     "_app/immutable/chunks/DQtX7Nic.js",
-    "_app/immutable/chunks/QkVDlOw7.js",
+    "_app/immutable/chunks/TSgyMr-o.js",
     "_app/immutable/chunks/Tajvzt7p.js",
-    "_app/immutable/entry/app.qeAb5kTb.js",
+    "_app/immutable/entry/app.PsEB0_jw.js",
     "_app/immutable/entry/payload.DSmR2FwN.js",
     "_app/immutable/entry/start.xZs7gxNw.js",
-    "_app/immutable/nodes/0.4M2Qm-jG.js",
+    "_app/immutable/nodes/0.CESdK_i5.js",
     "_app/immutable/nodes/1._l1QjS2J.js",
-    "_app/immutable/nodes/2.LTYL-6qq.js",
+    "_app/immutable/nodes/2.BL69Ybv-.js",
     "_app/version.json",
     "apple-touch-icon-180x180.png",
     "favicon.ico",
@@ -38,5 +38,5 @@
     "sw.js",
     "workbox-e50f449c.js"
   ],
-  "timestamp": 1798466346
+  "timestamp": 1798466449
 }
