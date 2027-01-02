@@ -1,1 +1,0 @@
-import{G as e,I as l,K as n,M as r,P as i,ct as a,et as o,q as s,st as c}from"../chunks/Btf6040_.js";import{t}from"../chunks/D6q923md.js";var u=l(`<h1> </h1> <p> </p>`,1);function d(l,d){a(d,!0);var f=u(),p=e(f),m=n(p,!0),h=s(p,2),g=n(h,!0);o(()=>{r(m,t.status),r(g,t.error?.message)}),i(l,f),c()}export{d as component};
